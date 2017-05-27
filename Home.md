@@ -10,5 +10,7 @@ type 指定类型，具体如下：
 
  *  search 搜索(2)
  *  song 单曲
+ *  album 专辑
+ *  artist 歌手
  *  musicurl 获得某些音乐链接
 
