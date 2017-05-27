@@ -8,7 +8,7 @@
 
 type 指定类型，具体如下：
 
- *  search 搜索
+ *  search 搜索(2)
  *  song 单曲
  *  musicurl 获得某些音乐链接
 
