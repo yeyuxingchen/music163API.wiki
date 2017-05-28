@@ -1,6 +1,6 @@
 ### [home](https://github.com/yeyuxingchen/music163API/wiki/)
 
-### [搜索(2)](https://github.com/yeyuxingchen/music163API/wiki/搜索)
+### [搜索(2)](https://github.com/yeyuxingchen/music163API/wiki/搜索(2))
 
 ### [单曲](https://github.com/yeyuxingchen/music163API/wiki/单曲)
 
