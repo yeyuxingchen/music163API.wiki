@@ -12,5 +12,9 @@ type 指定类型，具体如下：
  *  song 单曲
  *  album 专辑
  *  artist 歌手
+ *  lyric 歌词 
+ *  playlist 歌单
+ *  mv mv信息
+ *  atop50S 歌手top50
  *  musicurl 获得某些音乐链接
 
