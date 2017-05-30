@@ -17,3 +17,5 @@
 ### [歌手top50](https://github.com/yeyuxingchen/music163API/wiki/歌手top50)
 
 ### [获得某些音乐链接](https://github.com/yeyuxingchen/music163API/wiki/获得某些音乐链接)
+
+### [排行榜](https://github.com/yeyuxingchen/music163API/wiki/排行榜)
