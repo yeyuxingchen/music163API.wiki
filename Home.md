@@ -18,4 +18,4 @@ type 指定类型，具体如下：
  *  atop50S 歌手top50
  *  musicurl 获得某些音乐链接
  *  top  排行榜
-
+ *  uplaylist 用户歌单
